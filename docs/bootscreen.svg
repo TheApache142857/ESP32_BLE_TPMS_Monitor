@@ -1,0 +1,6 @@
+<svg viewBox="0 0 536 240" width="536" height="240" xmlns="http://www.w3.org/2000/svg" font-family="Menlo, Consolas, 'Courier New', monospace">
+  <rect x="0" y="0" width="536" height="240" rx="4" fill="#000000"/>
+  <text x="268" y="102" font-size="38" fill="#ffffff" text-anchor="middle">AIR PINGOUIN</text>
+  <text x="268" y="158" font-size="38" fill="#ffb000" text-anchor="middle">TPMS</text>
+  <text x="268" y="222" font-size="15" fill="#00e000" text-anchor="middle">SELF TEST IN PROGRESS  (MAX 3 SECONDS)</text>
+</svg>

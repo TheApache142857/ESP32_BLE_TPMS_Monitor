@@ -1,0 +1,18 @@
+<svg viewBox="0 0 536 240" width="536" height="240" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="536" height="240" rx="4" fill="#000000"/>
+  <rect x="8.5" y="6.5" width="254" height="228" fill="none" stroke="#545454" stroke-width="1"/>
+  <rect x="274.5" y="6.5" width="254" height="228" fill="none" stroke="#545454" stroke-width="1"/>
+
+  <text x="20" y="34" font-size="20" fill="#ffffff">FRONT</text>
+  <text x="250" y="34" font-size="20" text-anchor="end"><tspan fill="#ffffff">BATT </tspan><tspan fill="#ffb000">91%</tspan></text>
+  <text x="118" y="140" font-size="66" fill="#ffb000" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace">2.45</text>
+  <text x="205" y="140" font-size="24" fill="#00e5e5">BAR</text>
+  <text x="135" y="210" font-size="38" fill="#ffb000" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace">24.5&#176;C</text>
+
+  <text x="286" y="34" font-size="20" fill="#ffffff">REAR</text>
+  <text x="516" y="34" font-size="20" text-anchor="end"><tspan fill="#ffffff">BATT </tspan><tspan fill="#ffb000">78%</tspan></text>
+  <text x="384" y="140" font-size="66" fill="#ff2020" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace">1.85</text>
+  <text x="471" y="140" font-size="24" fill="#00e5e5">BAR</text>
+  <text x="401" y="200" font-size="38" fill="#ffb000" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace">31.0&#176;C</text>
+  <text x="401" y="228" font-size="18" fill="#00e5e5" text-anchor="middle">4 MIN AGO</text>
+</svg>

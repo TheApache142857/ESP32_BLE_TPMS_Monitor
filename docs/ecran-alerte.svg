@@ -1,0 +1,11 @@
+<svg viewBox="0 0 1092 240" width="546" height="120" xmlns="http://www.w3.org/2000/svg" font-family="Menlo, Consolas, 'Courier New', monospace">
+  <rect x="0" y="0" width="536" height="240" rx="4" fill="#b00000"/>
+  <text x="268" y="98" font-size="34" fill="#ffffff" text-anchor="middle">LOW TIRE PRESSURE</text>
+  <text x="268" y="160" font-size="34" fill="#ffffff" text-anchor="middle">REAR 1.85 BAR</text>
+  <text x="268" y="222" font-size="14" fill="#ffffff" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif">TAP TO ACKNOWLEDGE</text>
+
+  <rect x="556" y="0" width="536" height="240" rx="4" fill="#000000"/>
+  <text x="824" y="98" font-size="34" fill="#ffffff" text-anchor="middle">LOW TIRE PRESSURE</text>
+  <text x="824" y="160" font-size="34" fill="#ffffff" text-anchor="middle">REAR 1.85 BAR</text>
+  <text x="824" y="222" font-size="14" fill="#ffffff" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif">TAP TO ACKNOWLEDGE</text>
+</svg>
